@@ -1,12 +1,12 @@
 # PyLang
 
-A programming language and interpreter written in Python.
+Язык программирования и интерпретатор, написанный на Python.
 
 ## About
 
-PyLang is my personal project created to learn
-Python and understand how programming languages work.
+PyLang — это мой личный проект, созданный для изучения
+Python и понимания принципов работы языков программирования.
 
 ## Status
 
-Currently in development.
+В стадии разработки.
