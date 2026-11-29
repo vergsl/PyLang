@@ -1,6 +1,12 @@
-def main():
-    print("Welcome to PyLang!")
+# with open("src/program.py1", "r", encoding="utf-8") as file:
+#     content = file.read()
+    
+# print(content)
 
+x = 1
 
-if __name__ == "__main__":
-    main()
+with open("src/program.py1","r", encoding ="utf-8") as f:
+    for line in f:
+        
+        print(x, line.rstrip())
+        x += 1
