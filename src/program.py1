@@ -1,3 +1,6 @@
-Привет мир
-Привет Мир
-Привет МИР
+input name "Как тебя зовут?"
+input city "В каком городе ты живёшь?"
+print "Hello!"
+print name
+print city
+input 123
