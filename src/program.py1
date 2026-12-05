@@ -1,6 +1,2 @@
-input name "Как тебя зовут?"
-input city "В каком городе ты живёшь?"
-print "Hello!"
-print name
-print city
-input 123
+input-float height "Введите рост:"
+print height
